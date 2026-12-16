@@ -18,16 +18,16 @@ Gerenciador de finanças pessoais pelo terminal, feito em **TypeScript** para pr
 ## 📸 Screenshots
 
 **Listagem de transações**
-![Listagem](docs/screenshots/imagem_1.png)
+![Listagem](docs/screenshots/list.png)
 
 **Relatórios: saldo e total por categoria**
-![Relatórios](docs/screenshots/imagem_2.png)
+![Relatórios](docs/screenshots/report.png)
 
 **Filtro por período**
-![Filtro por período](docs/screenshots/imagem_3.png)
+![Filtro por período](docs/screenshots/list-periodo.png)
 
 **Exportação para CSV**
-![CSV](docs/screenshots/imagem_4.png)
+![CSV](docs/screenshots/csv.png)
 
 ## 🛠️ Tecnologias
 
